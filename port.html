@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Radha Deshmukh — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b1020;
+      --text: #e7ecf7;
+      --muted: #9fb0d0;
+      --brand: #6ea8ff;
+      --brand2: #9b8cff;
+      --shadow: 0 10px 30px rgba(0,0,0,.40);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, var(--bg), #0a0f1d);
+      color: var(--text);
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1100px, 92%); margin: auto; }
+    nav {
+      position: sticky; top: 0; background: rgba(16,22,45,.85);
+      display: flex; justify-content: space-between; padding: 12px 0;
+    }
+    nav .links a { margin: 0 12px; font-weight: 600; }
+    header {
+      padding: 60px 0; display: grid; gap: 30px;
+      grid-template-columns: 1.2fr 0.8fr; align-items: center;
+    }
+    header h1 { font-size: 2.4rem; margin: 12px 0; }
+    header p { color: var(--muted); }
+    .cta a {
+      display: inline-block; padding: 10px 20px; margin-right: 10px;
+      border-radius: 20px; font-weight: 600; background: var(--brand);
+      color: #fff; transition: .3s;
+    }
+    .cta a:hover { background: var(--brand2); }
+    .photo {
+      width: 300px; aspect-ratio: 1; border-radius: 20px;
+      overflow: hidden; box-shadow: var(--shadow);
+      margin: auto;
+    }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+    section { padding: 60px 0; }
+    h2 { font-size: 1.8rem; margin-bottom: 20px; }
+    .skills span {
+      display: inline-block; padding: 8px 12px; margin: 6px;
+      border-radius: 12px; background: rgba(255,255,255,.1);
+    }
+    footer {
+      padding: 20px; text-align: center; color: var(--muted);
+      border-top: 1px solid rgba(255,255,255,.1);
+    }
+    @media(max-width:900px){
+      header { grid-template-columns: 1fr; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="container">
+    <div><strong>Radha Deshmukh</strong></div>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="container">
+    <div>
+      <h1>Hi, I'm Radha</h1>
+      <p>Frontend Developer passionate about clean, responsive websites.</p>
+      <div class="cta">
+        <a href="#projects">View Projects</a>
+        <a href="#contact">Contact Me</a>
+      </div>
+    </div>
+    <div class="photo">
+      <!-- Replace with your photo path -->
+      <img src= "image/rad.jpg" alt="Radha Deshmukh">
+    </div>
+  </header>
+
+  <section id="about" class="container">
+    <h2>About</h2>
+    <p>I’m a frontend developer with strong knowledge of HTML, CSS, and JavaScript. I have a passion for creating modern, responsive, and user-friendly interfaces that deliver seamless user experiences. I enjoy transforming complex problems into intuitive, accessible, and visually appealing designs. I’m continuously expanding my skill set by exploring new technologies and frameworks, and I thrive in collaborative environments where I can contribute to building high-quality web applications..</p>
+  </section>
+
+  <section id="skills" class="container">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+      <span>Responsive Design</span><span>Git & GitHub</span>
+      <span>Basic React</span>
+    </div>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+    <p>⭐ Music Player — Built with HTML, CSS & JS</p>
+    <p>⭐ Portfolio Website — The page you’re viewing!</p>
+  </section>
+
+  <section id="contact" class="container">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:hello@example.com">radhaeshmukh81@gmail.com</a></p>
+    <p>Mobile No: 7875520678</p>
+    <p>LinkedIn: <a href="#">www.linkedin.com/in/radha-deshmukh-60b78222a
+</a></p>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Radha Deshmukh
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
